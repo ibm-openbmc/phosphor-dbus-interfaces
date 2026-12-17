@@ -44,6 +44,10 @@ enumerations:
           - name: Force
             description: >
                 A boolean option to force the bus ownership.
+          - name: Processor
+            description: >
+                A boolean option to acquire bus ownership of all processors
+                only.
 
 paths:
     - instance: /xyz/openbmc_project/control/sideband_bus
